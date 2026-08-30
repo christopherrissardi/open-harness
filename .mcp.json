@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "qmd": {
+      "command": "node",
+      "args": [".claude/scripts/qmd-mcp.mjs"]
+    },
+    "caveman": {
+      "command": "/home/christopher/.caveman/bin/caveman-mcp",
+      "args": []
+    }
+  }
+}
